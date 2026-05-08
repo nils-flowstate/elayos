@@ -8,7 +8,7 @@ services:
     container_name: elayos
     restart: unless-stopped
     ports:
-      - "5557:80"
+      - "6667:80"
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://localhost:80"]
       interval: 30s
