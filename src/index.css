@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold:      #C9A84C;
+  --deep-gold: #8B6914;
+  --onyx:      #0A0A0F;
+  --obsidian:  #12121A;
+  --lapis:     #1A2744;
+  --phoenix:   #E05020;
+  --sand:      #E8D5A3;
+  --muted:     #6B6B7A;
+  --white:     #FFFFFF;
+  --hero-bg:   #050508;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--onyx);
+  color: var(--sand);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Gold dust particle animation */
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(var(--drift, 20px)) scale(0.3);
+    opacity: 0;
+  }
+}
+
+.particle {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 6px var(--gold);
+  animation: floatUp var(--duration, 6s) ease-in-out var(--delay, 0s) infinite;
+  pointer-events: none;
+}
+
+/* Hero breathing glow */
+@keyframes breathe {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.hero-glow {
+  animation: breathe 6s ease-in-out infinite;
+}
+
+/* Scroll indicator bounce */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.scroll-bounce {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--onyx);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--deep-gold);
+  border-radius: 3px;
+}
+
+/* Audio progress bar */
+.audio-progress {
+  cursor: pointer;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(201, 168, 76, 0.2);
+  outline: none;
+}
+
+.audio-progress::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+  box-shadow: 0 0 4px var(--gold);
+}
+
+.audio-progress::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 4px var(--gold);
+}

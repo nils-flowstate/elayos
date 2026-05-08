@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "collaborate": "Zusammen",
+    "spotify": "Spotify",
+    "whatsapp": "WhatsApp",
+    "language": "English"
+  },
+  "hero": {
+    "tagline": "Erfahre Einzigartige Klänge",
+    "subtitle": "Zwischen Chaos und Ordnung",
+    "btn_music": "Produktion",
+    "btn_dj": "DJing",
+    "btn_whatsapp": "WhatsApp",
+    "scroll": ""
+  },
+  "collaborate": {
+    "heading": "Lass uns doch gemeinsam diesen Raum für unseren Ausdruck schaffen.",
+    "tabs": {
+      "music": "Musik",
+      "dj": "DJ",
+      "production": "Collaborate"
+    },
+    "music": {
+      "title": "Höre die Frequenz",
+      "subtitle": "Drei Welten. Drei Klänge. Dein Einstieg.",
+      "track1": "Nordic Thunder",
+      "track2": "River of Devotion",
+      "track3": "Flowing Through Unknown Realms",
+      "invitation": "Musik ist die älteste Sprache der Welt. Es erzählt unsere Geschichten, Gefühlt.",
+      "lets_collaborate": "Deine Musik ist Dein Ausdruck, der in die Welt gehört.",
+      "discover_more": "Oder erkunde alle Tracks auf Spotify",
+      "spotify_link": "Spotify Artist Profile →"
+    },
+    "dj": {
+      "title": "Sets - Vielseitig - Persönlich - Abgestimmt",
+      "subtitle": "Geschichten aus Höhen und Tiefen",
+      "availability_label": "Verfügbarkeit",
+      "availability": "Nach Absprache",
+      "genres_label": "Genres",
+      "genres": "Electronic · Techno · Ritual · Ambient",
+      "location_label": "Standort",
+      "locations": "Köln & überall",
+      "booking_label": "Anfragen",
+      "booking": "Nach Absprache",
+      "note": "Früher bekannt als W4mBo — Gleiche Seele. Neuer Name. Neues Kapitel.",
+      "btn": "Lass was Starten"
+    },
+    "production": {
+      "title": "Lass uns etwas erschaffen",
+      "subtitle": "Von der Idee zum Track — zusammen.",
+      "invitation": "Dein Ausdruck gehört in die Welt getragen. Lass uns gemeinsam die Welt eine Geschichte unserer Gefühle erzählen.",
+      "cta": "Lass was starten",
+      "more": "Mehr entsteht gerade. Folge auf Spotify."
+    }
+  },
+  "cta": {
+    "heading": "Lass uns zusammen rocken",
+    "body": "DJ Booking, Musik-Schöpfung, oder einfach Hallo — schreib mir.",
+    "btn_whatsapp": "WhatsApp",
+    "btn_spotify": "Follow auf Spotify"
+  },
+  "footer": {
+    "copy": "© 2026 Nils Tenkotte — ELAYOS",
+    "data_note": "Alle Daten auf EU-Servern. Keine Weitergabe.",
+    "links": {
+      "home": "Home",
+      "impressum": "Impressum",
+      "datenschutz": "Datenschutz"
+    }
+  },
+  "legal": {
+    "impressum": {
+      "title": "Impressum",
+      "responsible": "Verantwortlich für den Inhalt",
+      "name": "Nils Tenkotte",
+      "address": "Gertrudisstraße 7, 50859 Köln",
+      "email_label": "E-Mail",
+      "email": "nils@flowstate.foundation",
+      "whatsapp_label": "WhatsApp",
+      "whatsapp": "https://wa.me/message/C2FHRKQDW77AC1",
+      "note": "Diese Website ist ein privates Musik-Projekt. Es besteht keine Umsatzsteuerpflicht.",
+      "eu_dispute": "Hinweis zur EU-Streitschlichtung",
+      "eu_dispute_text": "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: https://ec.europa.eu/consumers/odr. Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+    },
+    "datenschutz": {
+      "title": "Datenschutzerklärung",
+      "intro": "Der Schutz deiner persönlichen Daten ist uns wichtig. Diese Seite verwendet keine Tracking-Tools, keine Cookies und keine Analyse-Software.",
+      "hosting_title": "Hosting",
+      "hosting_text": "Diese Website wird auf einem Server in der EU gehostet. Beim Aufruf der Seite werden serverseitig technisch notwendige Daten (IP-Adresse, Zeitstempel) verarbeitet. Diese Daten werden nicht gespeichert oder weitergegeben.",
+      "contact_title": "Kontaktaufnahme",
+      "contact_text": "Wenn du uns über WhatsApp oder E-Mail kontaktierst, werden deine Daten ausschließlich zur Bearbeitung deiner Anfrage verwendet und nicht an Dritte weitergegeben.",
+      "rights_title": "Deine Rechte",
+      "rights_text": "Du hast jederzeit das Recht auf Auskunft, Berichtigung und Löschung deiner gespeicherten Daten. Kontaktiere uns unter:",
+      "email": "nils@elayos.com",
+      "responsible_title": "Verantwortliche Stelle",
+      "responsible": "Nils Tenkotte, Gertrudisstraße 7, 50859 Köln"
+    }
+  },
+  "404": {
+    "message": "Diese Seite existiert nicht — aber dein Weg hat dich trotzdem hierher geführt.",
+    "back": "Zurück zur Startseite"
+  },
+  "links": {
+    "spotify": "https://open.spotify.com/intl-de/artist/1lS5n7US8saqwJGqJW89Ke?si=9S77PXcZTm-lCGxm_ualPQ",
+    "whatsapp": "https://wa.me/message/C2FHRKQDW77AC1"
+  }
+}

@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  elayos:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: elayos
+    restart: unless-stopped
+    ports:
+      - "5557:80"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:80"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

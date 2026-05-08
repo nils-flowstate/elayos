@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "collaborate": "Collaborate",
+    "spotify": "Spotify",
+    "whatsapp": "WhatsApp",
+    "language": "Deutsch"
+  },
+  "hero": {
+    "tagline": "Experience Unique Soundscapes",
+    "subtitle": "Chaos & Order",
+    "btn_music": "Production",
+    "btn_dj": "DJing",
+    "btn_whatsapp": "WhatsApp",
+    "scroll": ""
+  },
+  "collaborate": {
+    "heading": "Let's make music together and merge our souls",
+    "tabs": {
+      "music": "Production",
+      "dj": "DJ",
+      "production": "Collaborate"
+    },
+    "music": {
+      "title": "Hear the Frequency",
+      "subtitle": "Three worlds. Three sounds. Your entry point.",
+      "track1": "Nordic Thunder",
+      "track2": "River of Devotion",
+      "track3": "Flowing Through Unknown Realms",
+      "invitation": "These frequencies are portals. Hear them, feel them — and let's awaken your reality together.",
+      "lets_collaborate": "Let me hear your why",
+      "discover_more": "Or explore all tracks on Spotify",
+      "spotify_link": "Spotify Artist Profile →"
+    },
+    "dj": {
+      "title": "Let me play",
+      "subtitle": "Sets between worlds — Techno, Electronic, Ritual Sound",
+      "availability_label": "Availability",
+      "availability": "By arrangement",
+      "genres_label": "Genres",
+      "genres": "Electronic · Techno · Ritual · Ambient",
+      "location_label": "Location",
+      "locations": "Cologne & everywhere",
+      "booking_label": "Bookings",
+      "booking": "By arrangement",
+      "note": "Formerly known as W4mBo — Same soul. New name. New chapter.",
+      "btn": "Let's talk"
+    },
+    "production": {
+      "title": "Let's create something",
+      "subtitle": "From idea to track — together.",
+      "invitation": "Hey, you make music too. Let's make music together and merge our souls.",
+      "cta": "Let's talk",
+      "more": "More is being created. Follow on Spotify."
+    }
+  },
+  "cta": {
+    "heading": "Let's rock together",
+    "body": "DJ booking, music creation, or just hello — write to me.",
+    "btn_whatsapp": "WhatsApp",
+    "btn_spotify": "Follow on Spotify"
+  },
+  "footer": {
+    "copy": "© 2025 Nils Tenkotte — ELAYOS",
+    "data_note": "All data on EU servers. No sharing.",
+    "links": {
+      "home": "Home",
+      "impressum": "Imprint",
+      "datenschutz": "Privacy Policy"
+    }
+  },
+  "legal": {
+    "impressum": {
+      "title": "Imprint",
+      "responsible": "Responsible for content",
+      "name": "Nils Tenkotte",
+      "address": "Gertrudisstraße 7, 50859 Köln",
+      "email_label": "Email",
+      "email": "nils@elayos.com",
+      "whatsapp_label": "WhatsApp",
+      "whatsapp": "https://wa.me/message/C2FHRKQDW77AC1",
+      "note": "This website is a private music project. There is no VAT obligation.",
+      "eu_dispute": "EU Dispute Resolution Notice",
+      "eu_dispute_text": "The European Commission provides a platform for online dispute resolution (ODR): https://ec.europa.eu/consumers/odr. We are not obligated or willing to participate in dispute resolution proceedings before a consumer arbitration board."
+    },
+    "datenschutz": {
+      "title": "Privacy Policy",
+      "intro": "Protecting your personal data is important to us. This site uses no tracking tools, no cookies, and no analytics software.",
+      "hosting_title": "Hosting",
+      "hosting_text": "This website is hosted on a server in the EU. When accessing the site, technically necessary data (IP address, timestamp) is processed server-side. This data is not stored or shared.",
+      "contact_title": "Contact",
+      "contact_text": "If you contact us via WhatsApp or email, your data is used solely to process your request and is not passed on to third parties.",
+      "rights_title": "Your Rights",
+      "rights_text": "You have the right to access, correct, and delete your stored data at any time. Contact us at:",
+      "email": "nils@elayos.com",
+      "responsible_title": "Data Controller",
+      "responsible": "Nils Tenkotte, Gertrudisstraße 7, 50859 Köln"
+    }
+  },
+  "404": {
+    "message": "This page doesn't exist — but your path brought you here anyway.",
+    "back": "Back to home"
+  },
+  "links": {
+    "spotify": "https://open.spotify.com/intl-de/artist/1lS5n7US8saqwJGqJW89Ke?si=9S77PXcZTm-lCGxm_ualPQ",
+    "whatsapp": "https://wa.me/message/C2FHRKQDW77AC1"
+  }
+}

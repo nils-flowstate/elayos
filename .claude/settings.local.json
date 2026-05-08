@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x /Users/nilstenkotte/Documents/-01_Coding/01_VSCode/elayos.com/deploy.sh)"
+    ]
+  }
+}
